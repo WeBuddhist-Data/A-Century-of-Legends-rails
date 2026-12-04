@@ -200,6 +200,8 @@
   },
   "active": "4e8c00e6a59d95df",
   "lastOpenFiles": [
+    "1-SOURCES/Text/རྟོགས་པ་བརྗོད་པ་བརྒྱ་པ། (1).md",
+    "1-SOURCES/Text/རྟོགས་པ་བརྗོད་པ་བརྒྱ་པ།.md",
     "README.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
@@ -233,8 +235,6 @@
     "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
     "4-SYSTEM/Skills/format-commentary/SKILL.md",
     "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md",
-    "4-SYSTEM/Skills/commentary-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md"
   ]
 }
